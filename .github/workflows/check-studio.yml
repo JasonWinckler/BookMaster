@@ -23,7 +23,8 @@ jobs:
           cp .openai/hosting.example.json .openai/hosting.json
           node --check ui/studio.js
           node build.mjs
-          node --experimental-default-type=module test.mjs
+          echo '{"type":"module"}' > dist/package.json
+          node test.mjs
           python3 -m py_compile connector/studio_sync.py
           python3 - <<'PY'
           import json, pathlib
