@@ -11,7 +11,7 @@ Use **Add file → Upload files** inside the appropriate folder, then **Commit c
 | [photographs](photographs/) | Photographs for individual pages |
 | [ornaments](ornaments/) | Decorative vignettes and page motifs |
 
-A complete cover takes precedence over a logo. A single file in either folder is accepted even with its original name. If there are several, use the standard filename for the selected version. PNG and JPEG files are supported. Keep each upload under 20 MiB. The print page has a 4∶5 aspect ratio. The whole image fits without cropping.
+A complete cover takes precedence over a logo. A single file in either folder is accepted even with its original name. If there are several, use the standard filename for the selected version. PNG and JPEG files are supported. Keep each upload under 20 MiB. The print page has a 2∶3 aspect ratio. The whole image fits without cropping.
 
 Use [layout.json](layout.json) to place interior pictures. Add one entry per printed page. The cover is page 1 and the author page is page 2. For example, once the referenced drawing exists, this would place it on page 6.
 
