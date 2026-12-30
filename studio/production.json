@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "stepLabels": ["Research", "Research decision", "Writing", "Review", "Page decision", "Finalise"],
+  "allowPaidStarts": false,
+  "editorialNotes": true,
+  "sourcesPerSearch": 10,
+  "artwork": "assets/images/layout.json"
+}

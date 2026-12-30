@@ -1,0 +1,35 @@
+name: Check BookMaster Studio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'studio/**'
+      - 'assets/images/**'
+      - '.github/workflows/check-studio.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate the Studio source and artwork settings without provider credentials
+        working-directory: studio
+        run: |
+          set -eu
+          cp .openai/hosting.example.json .openai/hosting.json
+          node --check ui/studio.js
+          node build.mjs
+          node --experimental-default-type=module test.mjs
+          python3 -m py_compile connector/studio_sync.py
+          python3 - <<'PY'
+          import json, pathlib
+          config = json.loads(pathlib.Path("production.json").read_text())
+          assert config["schema"] == 1 and len(config["stepLabels"]) == 6
+          assert config["sourcesPerSearch"] >= 10 and config["artwork"] == "assets/images/layout.json"
+          assert type(config["allowPaidStarts"]) is bool
+          assert isinstance(json.loads(pathlib.Path("../assets/images/layout.json").read_text()),dict)
+          PY
