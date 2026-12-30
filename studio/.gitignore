@@ -1,0 +1,8 @@
+dist/
+.env*
+*.tar*
+.sites-runtime/
+node_modules/
+
+.openai/hosting.json
+__pycache__/

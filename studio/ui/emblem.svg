@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="204 183 872 791">
+<title>Order of Shadows • the divided globe and three steps</title>
+<defs>
+ <linearGradient id="sun" x1="0" x2=".7" y1="0" y2="1">
+ <stop stop-color="#f8c755"/><stop offset=".29" stop-color="#ffe18b"/><stop offset=".63" stop-color="#ffce5f"/><stop offset=".83" stop-color="#ffdd81"/><stop offset="1" stop-color="#e5a331"/>
+ </linearGradient>
+ <linearGradient id="fold" x1="0" x2=".4" y1="0" y2="1">
+ <stop stop-color="#f4b946"/><stop offset=".25" stop-color="#ffe78c"/><stop offset=".48" stop-color="#ffda74"/><stop offset=".79" stop-color="#f8c557"/><stop offset=".95" stop-color="#ffdb78"/><stop offset="1" stop-color="#f0af43"/>
+ </linearGradient>
+ <clipPath id="world"><circle cx="634" cy="532" r="333"/></clipPath>
+ <clipPath id="lit"><path d="M296 190H639V871H296Z"/></clipPath>
+ <path id="meridians" d="M640 198C372 314 305 683 574 861M640 198C474 302 454 776 640 874M640 198C907 334 939 702 709 874M640 198C805 312 828 767 640 874M290 400C479 289 813 289 991 403M287 539C390 484 855 488 993 542M288 649C484 752 820 746 1003 642M639 186V872"/>
+
+</defs>
+<g clip-path="url(#world)">
+ <circle cx="634" cy="532" r="333" fill="#000"/>
+ <use href="#meridians" fill="none" stroke="#fdd16a" stroke-width="2.65"/>
+ <g clip-path="url(#lit)">
+  <circle cx="634" cy="532" r="333" fill="url(#sun)"/>
+  <use href="#meridians" fill="none" stroke="#000" stroke-width="4.3"/>
+ </g>
+</g>
+<circle cx="634" cy="532" r="333" fill="none" stroke="#fdd371" stroke-width="4.3"/>
+<path d="M215 886C438 943 416 605 502 488C562 444 550 326 640 326C721 326 712 441 772 490C851 563 846 929 1068 884L974 966H323Z" fill="#000"/>
+<g fill="url(#fold)">
+ <path d="M550 466C575 429 566 335 638 333C708 330 707 422 739 457C717 433 689 437 672 385C678 415 696 435 707 444C674 435 674 396 656 364C665 407 678 422 700 441C674 438 659 461 624 457Q591 446 573 454Q613 431 629 379Q611 421 590 433Q608 409 613 365Q598 413 590 429Z"/>
+ <path d="M538 480C606 421 607 499 681 451C707 434 728 447 759 479C726 463 710 458 667 481C612 511 585 449 538 480Z"/>
+ <path d="M521 497C564 432 615 521 677 484C715 462 738 450 777 498C743 470 728 481 694 503C627 545 578 453 521 497Z"/>
+ <path d="M215 886C363 924 430 753 462 632C432 763 370 934 215 886Z"/>
+ <path d="M286 916C463 909 451 543 519 499C481 578 491 924 286 916Z"/>
+ <path d="M347 945C503 947 507 634 537 533C526 668 514 954 347 945Z"/>
+ <path d="M372 954C513 954 552 670 575 563C555 728 505 993 372 954Z"/>
+ <path d="M506 885C550 830 582 719 603 618Q571 830 506 885Z"/>
+ <path d="M567 786Q616 665 626 531Q627 681 567 786Z"/>
+ <path d="M639 509C693 538 720 452 771 499C837 566 820 927 1064 883C827 969 846 586 770 514C820 639 789 871 966 929C822 941 762 682 758 575C755 732 815 919 936 950C790 938 738 705 720 587C725 757 786 937 910 954C747 960 713 711 699 608Q706 717 728 784Q679 764 668 626Q664 700 650 771L640 814Z"/>
+ <path d="M636 814L640 715 644 814ZM605 820H675L682 833H597ZM585 860H695L705 876H577ZM553 907H730L749 929H534Z"/>
+</g>
+<path d="M640 512C704 529 720 442 778 500C705 450 716 563 640 522Z" fill="#000"/>
+</svg>
